@@ -1,0 +1,13 @@
+# Binary
+agent-run
+
+# Nix
+result
+bin/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

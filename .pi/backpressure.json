@@ -1,0 +1,12 @@
+{
+  "commands": {
+    "**/*.go": {
+      "name": "go-lint",
+      "run": "./.pi/go_auto_backpressure.sh {files}"
+    }
+  },
+  "trigger": {
+    "modifications": 3,
+    "files": 2
+  }
+}
